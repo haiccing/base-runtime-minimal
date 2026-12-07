@@ -1,0 +1,10 @@
+{
+  "description": "The package on its own, in a floating instance: deployed in an install of its own and run there, and its info, its code, its mrepo side and its structure check without problems.",
+  "tests": [
+    "deployed",
+    "info",
+    "code",
+    "mrepo",
+    "package"
+  ]
+}

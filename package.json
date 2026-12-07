@@ -1,0 +1,31 @@
+{
+  "name": "base-runtime-minimal",
+  "description": "The minimal runtime: a host of planes started on a deployed folder, bare <bundle> <dir>; the package unpacks itself there, its runtime started last.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "modules": [
+    "pear-full-square/base-runtime-minimal",
+    "pear-full-square/base-package-unpack",
+    "pear-full-square/mrepo-base-info",
+    "pear-full-square/pkgm-base-check"
+  ],
+  "principal": [
+    "pear-full-square/base-runtime-minimal"
+  ],
+  "template": {
+    "repository": "haiccing/base-docs-package",
+    "commit": "c3c1d8f7ba24d1430e177baefcd595040bc2ac6a"
+  },
+  "scripts": {
+    "test": "bare test/run.js"
+  },
+  "status": "active",
+  "pending": [],
+  "signoff": {
+    "package": null,
+    "integration": null,
+    "regression": null
+  }
+}

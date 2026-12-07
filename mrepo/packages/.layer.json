@@ -1,0 +1,7 @@
+{
+  "mode": "replicated",
+  "description": "The packages a deployment of the minimal runtime is made of, in deploy order: itself alone, the runtime the deployment starts last.",
+  "packages": [
+    "haiccing/base-runtime-minimal"
+  ]
+}
