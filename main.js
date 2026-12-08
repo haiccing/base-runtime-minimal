@@ -1,4 +1,4 @@
-// The package's dispatcher, its bundle's main (generated: tools/lib/dispatcher.js).
+// The package's dispatcher, its bundle's main (generated: base-package-builder's lib/dispatcher.js).
 // run(target, { dryRun }): every entry, by path. Started as the program
 // (bare <package>.bundle [target] ..., or bare main.js from its folder):
 // the target (a known path, /deploy <folder> its unpacking; else /run,

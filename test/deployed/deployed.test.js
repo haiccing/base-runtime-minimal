@@ -56,7 +56,7 @@ const UNPACK = ['unpack/plane', 'unpack/place', 'unpack/lay', 'unpack/commit']
 
 test('deployed in an install of its own by the minimal boot: linked, laid out, its runtime started last, every step a record committed; again: deployed already; stopped; deployed again: started again', { timeout: 180000 }, async (t) => {
   if (!SOURCES || !existsSync(join(SOURCES, 'haiccing', 'manifest.json'))) {
-    t.fail(`SOURCES not set, or no haiccing/manifest.json there (${SOURCES}): the pre-release sets it (tools/package-test.js)`)
+    t.fail(`SOURCES not set, or no haiccing/manifest.json there (${SOURCES}): the pre-release sets it (base-package-builder's package-test.js)`)
     return
   }
   const work = mkdtempSync(join(os.tmpdir(), 'runtime-minimal-deployed-'))

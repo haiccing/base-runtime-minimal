@@ -25,4 +25,5 @@ included.
 ## Sources
 
 `SOURCES`: the sources folder (the pre-release sets it,
-`tools/package-test.js`). Without it the test fails, never skips.
+`base-package-builder`'s `package-test.js`). Without it the test fails,
+never skips.
