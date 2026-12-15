@@ -1,13 +1,13 @@
 {
   "package": "haiccing/base-runtime-minimal",
-  "content": "e18aed9c873fd70ee1b42cf77276f667b382fca7322e4e9f1a875e876b0ffa37",
+  "content": "681211e6fddacc6362f00ef5fc75aafc5c8e5e1182ddfec7de4a4c69d21162d5",
   "bare": "v1.36.0",
-  "date": "2026-12-07T20:22:57.811Z",
+  "date": "2026-12-15T10:37:15.658Z",
   "set": "full",
   "ok": true,
   "units": [
     {
-      "unit": "/test/deployed",
+      "unit": "bundle/test/deployed",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -20,7 +20,7 @@
       "failures": []
     },
     {
-      "unit": "/test/info",
+      "unit": "bundle/test/info",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -33,7 +33,7 @@
       "failures": []
     },
     {
-      "unit": "/test/code",
+      "unit": "bundle/test/code",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -46,7 +46,7 @@
       "failures": []
     },
     {
-      "unit": "/test/mrepo",
+      "unit": "bundle/test/mrepo",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -59,7 +59,7 @@
       "failures": []
     },
     {
-      "unit": "/test/package",
+      "unit": "bundle/test/package",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -72,7 +72,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/base-package-unpack",
+      "unit": "bundle/test/modules/pear-full-square/base-package-unpack",
       "ok": true,
       "tests": {
         "passed": 8,
@@ -85,7 +85,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/base-request-read-only",
+      "unit": "bundle/test/modules/pear-full-square/base-request-read-only",
       "ok": true,
       "tests": {
         "passed": 2,
@@ -98,7 +98,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/base-runtime-minimal",
+      "unit": "bundle/test/modules/pear-full-square/base-runtime-minimal",
       "ok": true,
       "tests": {
         "passed": 5,
@@ -111,20 +111,20 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mrepo-base-info",
+      "unit": "bundle/test/modules/pear-full-square/mrepo-base-info",
       "ok": true,
       "tests": {
         "passed": 11,
         "total": 11
       },
       "asserts": {
-        "passed": 92,
-        "total": 92
+        "passed": 77,
+        "total": 77
       },
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mrepo-base-request",
+      "unit": "bundle/test/modules/pear-full-square/mrepo-base-request",
       "ok": true,
       "tests": {
         "passed": 48,
@@ -137,7 +137,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-avro",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-avro",
       "ok": true,
       "tests": {
         "passed": 12,
@@ -150,7 +150,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-container-document",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-container-document",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -163,7 +163,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-git",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-git",
       "ok": true,
       "tests": {
         "passed": 154,
@@ -176,7 +176,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-topic-folder",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-topic-folder",
       "ok": true,
       "tests": {
         "passed": 10,
@@ -189,7 +189,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-uri",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-uri",
       "ok": true,
       "tests": {
         "passed": 22,
@@ -202,7 +202,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-value",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-value",
       "ok": true,
       "tests": {
         "passed": 3,
@@ -215,7 +215,7 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/mycelium-value-json",
+      "unit": "bundle/test/modules/pear-full-square/mycelium-value-json",
       "ok": true,
       "tests": {
         "passed": 1,
@@ -228,15 +228,15 @@
       "failures": []
     },
     {
-      "unit": "/test/modules/pear-full-square/pkgm-base-check",
+      "unit": "bundle/test/modules/pear-full-square/pkgm-base-check",
       "ok": true,
       "tests": {
-        "passed": 30,
-        "total": 30
+        "passed": 33,
+        "total": 33
       },
       "asserts": {
-        "passed": 116,
-        "total": 116
+        "passed": 129,
+        "total": 129
       },
       "failures": []
     }
