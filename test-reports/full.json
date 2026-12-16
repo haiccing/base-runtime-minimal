@@ -1,8 +1,8 @@
 {
   "package": "haiccing/base-runtime-minimal",
-  "content": "681211e6fddacc6362f00ef5fc75aafc5c8e5e1182ddfec7de4a4c69d21162d5",
-  "bare": "v1.36.0",
-  "date": "2026-12-15T10:37:15.658Z",
+  "content": "3c1b2135aec3a572b6153ae3808f024ec947b2f93f37727a04fb287f5351e059",
+  "bare": "v1.40.0",
+  "date": "2026-12-16T07:14:39.076Z",
   "set": "full",
   "ok": true,
   "units": [
